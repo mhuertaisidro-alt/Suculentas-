@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Suculentas</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #f0fff0;
+            margin: 0;
+        }
+        header {
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        section {
+            padding: 20px;
+        }
+        h2 {
+            color: #2e8b57;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+        }
+        .card {
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 0 5px gray;
+            text-align: center;
+        }
+        img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .paquetes {
+            background-color: #e6ffe6;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>🌵 Mundo de las Suculentas 🌵</h1>
+    <p>Tipos, cuidados y paquetes disponibles</p>
+</header>
+
+<section>
+    <h2>🌱 ¿Qué son las suculentas?</h2>
+    <p>Las suculentas son plantas que almacenan agua en sus hojas, tallos o raíces, lo que les permite sobrevivir en climas secos.</p>
+</section>
+
+<section>
+    <h2>🌞 Cuidados básicos</h2>
+    <ul>
+        <li>Luz: 4-6 horas de sol</li>
+        <li>Riego: Solo cuando la tierra esté seca</li>
+        <li>Sustrato: Con buen drenaje</li>
+        <li>Temperatura: 15°C a 30°C</li>
+        <li>Evitar exceso de agua</li>
+    </ul>
+</section>
+
+<section>
+    <h2>🌿 Tipos de suculentas</h2>
+    <div class="grid">
+
+        <!-- 20 suculentas -->
+        <div class="card"><img src="https://source.unsplash.com/200x200/?echeveria"><p>Echeveria</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?aloe"><p>Aloe Vera</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?crassula"><p>Crassula</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?haworthia"><p>Haworthia</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?sedum"><p>Sedum</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?kalanchoe"><p>Kalanchoe</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?graptopetalum"><p>Graptopetalum</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?aeonium"><p>Aeonium</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?agave"><p>Agave</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?dudleya"><p>Dudleya</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?senecio"><p>Senecio</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?portulaca"><p>Portulaca</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?adromischus"><p>Adromischus</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?cotyledon"><p>Cotyledon</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?euphorbia"><p>Euphorbia</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?pleiospilos"><p>Pleiospilos</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?fenestraria"><p>Fenestraria</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?pachyphytum"><p>Pachyphytum</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?graptosedum"><p>Graptosedum</p></div>
+        <div class="card"><img src="https://source.unsplash.com/200x200/?cactus"><p>Cactus suculento</p></div>
+
+    </div>
+</section>
+
+<section class="paquetes">
+    <h2>🪴 Paquetes disponibles</h2>
+    <div class="grid">
+
+        <div class="card">
+            <h3>Paquete Básico</h3>
+            <p>5 suculentas + macetas pequeñas</p>
+            <p><strong>$500 MXN</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Paquete Intermedio</h3>
+            <p>10 suculentas + macetas decorativas</p>
+            <p><strong>$750 MXN</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Paquete Premium</h3>
+            <p>15 suculentas + macetas + tierra especial</p>
+            <p><strong>$1000 MXN</strong></p>
+        </div>
+
+        <div class="card">
+            <h3>Paquete Deluxe</h3>
+            <p>20 suculentas + macetas + kit completo</p>
+            <p><strong>$1500 MXN</strong></p>
+        </div>
+
+    </div>
+</section>
+
+<footer style="text-align:center; padding:20px; background:#2e8b57; color:white;">
+    <p>🌿 Proyecto de suculentas 🌿</p>
+</footer>
+
+</body>
+</html>
